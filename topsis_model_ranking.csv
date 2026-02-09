@@ -1,0 +1,6 @@
+Model Name,TOPSIS Score,Rank
+sentence-transformers/all-MiniLM-L6-v2,0.9989605654216122,1
+sentence-transformers/paraphrase-MiniLM-L12-v2,0.9187775230195661,2
+distilbert-base-uncased,0.5728364256834761,3
+sentence-transformers/all-mpnet-base-v2,0.4956735703876935,4
+roberta-base,0.0,5
